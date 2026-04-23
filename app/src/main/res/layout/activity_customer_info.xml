@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- 🔙 Quay lại -->
+        <Button
+            android:id="@+id/btnBack"
+            android:text="← Quay lại"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- 📌 THÔNG TIN XE -->
+
+        <!-- Ảnh xe -->
+        <ImageView
+            android:id="@+id/imgXe"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Tên xe -->
+        <TextView
+            android:id="@+id/txtTenXe"
+            android:text="Tên xe"
+            android:textSize="16sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Biển số -->
+        <TextView
+            android:id="@+id/txtBienSo"
+            android:text="Biển số"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Giá -->
+        <TextView
+            android:id="@+id/txtGia"
+            android:text="Giá: 0 VND"
+            android:background="#EEEEEE"
+            android:padding="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- 📌 THÔNG TIN KHÁCH -->
+        <TextView
+            android:text="Thông tin khách hàng"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Họ tên -->
+        <EditText
+            android:id="@+id/edtHoTen"
+            android:hint="Họ tên"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- SĐT -->
+        <EditText
+            android:id="@+id/edtSDT"
+            android:hint="Số điện thoại"
+            android:inputType="phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Ngày đặt -->
+        <TextView
+            android:id="@+id/txtNgayDat"
+            android:text="Ngày đặt"
+            android:background="#EEEEEE"
+            android:padding="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Ngày lấy -->
+        <EditText
+            android:id="@+id/edtNgayLay"
+            android:hint="Ngày lấy (yyyy-mm-dd)"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Số ngày thuê -->
+        <EditText
+            android:id="@+id/edtSoNgay"
+            android:hint="5"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Tổng tiền -->
+        <TextView
+            android:id="@+id/txtTongTien"
+            android:text="Tổng tiền: 0 VND"
+            android:background="#EEEEEE"
+            android:padding="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Thanh toán -->
+        <EditText
+            android:id="@+id/edtThanhToan"
+            android:hint="Hình thức thanh toán"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Ghi chú -->
+        <EditText
+            android:id="@+id/edtGhiChu"
+            android:hint="Ghi chú"
+            android:minLines="2"
+            android:gravity="top"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- 🔥 Button thuê -->
+        <Button
+            android:id="@+id/btnThue"
+            android:text="Xác nhận thuê xe"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+</ScrollView>
